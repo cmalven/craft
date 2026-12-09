@@ -140,8 +140,6 @@
       <path value="$PROJECT_DIR$/vendor/craftcms/ckeditor" />
       <path value="$PROJECT_DIR$/vendor/putyourlightson/craft-sprig-core" />
       <path value="$PROJECT_DIR$/vendor/league/flysystem-local" />
-      <path value="$PROJECT_DIR$/vendor/ml/iri" />
-      <path value="$PROJECT_DIR$/vendor/ml/json-ld" />
       <path value="$PROJECT_DIR$/vendor/oscarotero/html-parser" />
       <path value="$PROJECT_DIR$/vendor/embed/embed" />
       <path value="$PROJECT_DIR$/vendor/verbb/hyper" />
@@ -247,6 +245,8 @@
       <path value="$PROJECT_DIR$/vendor/opis/uri" />
       <path value="$PROJECT_DIR$/vendor/league/event" />
       <path value="$PROJECT_DIR$/vendor/league/oauth2-server" />
+      <path value="$PROJECT_DIR$/vendor/symfony/polyfill-time" />
+      <path value="$PROJECT_DIR$/vendor/spomky-labs/aes-key-wrap" />
     </include_path>
   </component>
   <component name="PhpInterpreters">

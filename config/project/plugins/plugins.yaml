@@ -1,0 +1,360 @@
+aws-s3:
+  edition: standard
+  enabled: true
+  schemaVersion: '2.0'
+blitz:
+  edition: standard
+  enabled: true
+  licenseKey: ONU7VUDYBB41UH09QCWVCXLC
+  schemaVersion: 5.16.0
+ckeditor:
+  edition: standard
+  enabled: true
+  schemaVersion: 5.6.0.0
+cp-css:
+  edition: standard
+  enabled: true
+  schemaVersion: 2.0.0
+  settings:
+    additionalCss: ''
+    cssFile: '@web/styles/cp-styles.css'
+craft-ray:
+  edition: standard
+  enabled: true
+  schemaVersion: 1.0.0
+expanded-singles:
+  edition: standard
+  enabled: true
+  schemaVersion: 1.0.0
+  settings:
+    expandSingles: true
+    redirectToEntry: true
+imager-x:
+  edition: lite
+  enabled: true
+  licenseKey: 024IM8SZIVLFI0KQIYAOS7T5
+  schemaVersion: 4.0.0
+matrix-field-preview:
+  edition: standard
+  enabled: true
+  licenseKey: DWPVZ2CRYQLSB7I5LSAI7UIU
+  schemaVersion: 5.3.2
+  settings:
+    defaultFieldEnabledSetting: ''
+    defaultFieldTakeoverSetting: ''
+    defaultPreviewEnabledSetting: '1'
+    previewSubpath: ''
+    previewVolumeUid: c3cd0427-3897-4d49-8da8-201a60332b43 # Block Previews
+navigation:
+  edition: standard
+  enabled: true
+  licenseKey: BCF2C6GJK6PBE9DJ4ZEWC5IN
+  schemaVersion: 4.0.10
+queue-monitor:
+  edition: standard
+  enabled: true
+  schemaVersion: 1.0.0
+  settings:
+    failedJobUserGroup: null
+    restartFailedJobs: true
+    restartInterval: 10
+    restartMaxTries: 3
+    sendFailedJobEmail: false
+retour:
+  edition: standard
+  enabled: true
+  licenseKey: 4VULO0YKMW6N5DH3KYMDG7ZD
+  schemaVersion: 3.0.12
+  settings:
+    alwaysStripQueryString: false
+    automaticallyTrimStatistics: true
+    createUriChangeRedirects: true
+    csvColumnDelimiter: ','
+    dynamicRedirectDisplayLimit: 100
+    enableApiEndpoint: false
+    enableStatistics: true
+    pluginName: Redirects
+    preserveQueryString: false
+    recordRemoteIp: true
+    refreshIntervalSecs: 5
+    resolveCraftSites: true
+    setNoCacheHeaders: true
+    staticRedirectDisplayLimit: 100
+    statisticsRateLimitMs: 3600000
+    statsDisplayLimit: 1000
+    statsStoredLimit: 1000
+    stripQueryStringFromStats: true
+    uriChangeRedirectSrcMatch: pathonly
+seomatic:
+  edition: standard
+  enabled: true
+  licenseKey: BP8XXUAS8JUZ432IFAVOR3DG
+  schemaVersion: 3.0.13
+sherlock:
+  edition: lite
+  enabled: true
+  schemaVersion: 5.4.0
+  settings:
+    apiKey: zblzvmppfcewwwpsyxipdxrwqwtkhcuf
+    blowfishHashCost:
+      __assoc__:
+        -
+          - threshold
+          - 13
+    contentSecurityPolicy:
+      __assoc__:
+        -
+          - canFail
+          - true
+    contentSecurityPolicySettings:
+      __assoc__:
+        -
+          - enabled
+          - false
+        -
+          - enforce
+          - false
+        -
+          - header
+          - true
+        -
+          - directives
+          -
+            -
+              - 1
+              - default-src
+              - "'self'"
+    cooldownDuration:
+      __assoc__:
+        -
+          - threshold
+          - 300
+    cors:
+      __assoc__:
+        -
+          - forceFail
+          - true
+    craftFilePermissions:
+      __assoc__:
+        -
+          - canFail
+          - true
+    craftFolderPermissions:
+      __assoc__:
+        -
+          - canFail
+          - true
+    craftFoldersAboveWebRoot:
+      __assoc__:
+        -
+          - canFail
+          - true
+    criticalCraftUpdates:
+      __assoc__:
+        -
+          - forceFail
+          - true
+    criticalPluginUpdates:
+      __assoc__:
+        -
+          - forceFail
+          - true
+    defaultDirMode:
+      __assoc__:
+        -
+          - canFail
+          - true
+        -
+          - threshold
+          - 509
+    defaultFileMode:
+      __assoc__:
+        -
+          - canFail
+          - true
+        -
+          - threshold
+          - 436
+    defaultTokenDuration:
+      __assoc__:
+        -
+          - canFail
+          - true
+        -
+          - threshold
+          - 86400
+    devMode:
+      __assoc__:
+        -
+          - forceFail
+          - true
+    disabledTests: null
+    elevatedSessionDuration:
+      __assoc__:
+        -
+          - canFail
+          - true
+        -
+          - threshold
+          - 300
+    enableCsrfProtection:
+      __assoc__:
+        -
+          - canFail
+          - true
+    expectCT:
+      __assoc__:
+        -
+          - canFail
+          - true
+    headerProtectionSettings:
+      __assoc__:
+        -
+          - enabled
+          - true
+        -
+          - headers
+          -
+            -
+              - true
+              - Referrer-Policy
+              - no-referrer-when-downgrade
+            -
+              - true
+              - Strict-Transport-Security
+              - max-age=15552000
+            -
+              - true
+              - X-Content-Type-Options
+              - nosniff
+            -
+              - true
+              - X-Frame-Options
+              - SAMEORIGIN
+    highSecurityLevel: false
+    httpsControlPanel:
+      __assoc__:
+        -
+          - forceFail
+          - true
+    httpsFrontEnd:
+      __assoc__:
+        -
+          - forceFail
+          - true
+    integrationSettings: null
+    invalidLoginWindowDuration:
+      __assoc__:
+        -
+          - threshold
+          - 3600
+    maxInvalidLogins:
+      __assoc__:
+        -
+          - canFail
+          - true
+        -
+          - threshold
+          - 5
+    maxScans: false
+    monitor: false
+    notificationEmailAddresses: chris@malven.co
+    phpComposerVersion:
+      __assoc__:
+        -
+          - canFail
+          - true
+    phpVersion:
+      __assoc__:
+        -
+          - canFail
+          - true
+    preventUserEnumeration:
+      __assoc__:
+        -
+          - canFail
+          - true
+    referrerPolicy:
+      __assoc__:
+        -
+          - canFail
+          - true
+    rememberedUserSessionDuration:
+      __assoc__:
+        -
+          - threshold
+          - 12096004
+    requireEmailVerification:
+      __assoc__:
+        -
+          - canFail
+          - true
+    sanitizeSvgUploads:
+      __assoc__:
+        -
+          - canFail
+          - true
+    sendPoweredByHeader:
+      __assoc__:
+        -
+          - canFail
+          - false
+    strictTransportSecurity:
+      __assoc__:
+        -
+          - canFail
+          - true
+        -
+          - threshold
+          - 15552000
+    testToEmailAddress:
+      __assoc__:
+        -
+          - canFail
+          - true
+    translationDebugOutput:
+      __assoc__:
+        -
+          - canFail
+          - true
+    useSecureCookies:
+      __assoc__:
+        -
+          - canFail
+          - true
+    userSessionDuration:
+      __assoc__:
+        -
+          - canFail
+          - true
+        -
+          - threshold
+          - 3600
+    verificationCodeDuration:
+      __assoc__:
+        -
+          - canFail
+          - true
+        -
+          - threshold
+          - 86400
+    webAliasInSiteBaseUrl:
+      __assoc__:
+        -
+          - forceFail
+          - true
+    webAliasInVolumeBaseUrl:
+      __assoc__:
+        -
+          - forceFail
+          - true
+    xContentTypeOptions:
+      __assoc__:
+        -
+          - canFail
+          - true
+    xFrameOptions:
+      __assoc__:
+        -
+          - canFail
+          - true
