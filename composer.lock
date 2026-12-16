@@ -4,7 +4,7 @@
     "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
     "This file is @generated automatically"
   ],
-  "content-hash": "ff82e10acecaf5c55389c3c44af63cec",
+  "content-hash": "e2aff553f157d7542eb77d337d8b3a1b",
   "packages": [
     {
       "name": "amphp/amp",
@@ -7569,11 +7569,11 @@
     },
     {
       "name": "putyourlightson/craft-blitz",
-      "version": "5.16.2",
+      "version": "5.17.0",
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/putyourlightson/craft-blitz/zipball/48d99e8612107c61fdf558c6ee6d52d933d6e753",
-        "reference": "48d99e8612107c61fdf558c6ee6d52d933d6e753",
+        "url": "https://api.github.com/repos/putyourlightson/craft-blitz/zipball/427c21c34ddf0f5e497539862ee9ef8974af6b57",
+        "reference": "427c21c34ddf0f5e497539862ee9ef8974af6b57",
         "shasum": ""
       },
       "require": {
@@ -7617,8 +7617,8 @@
         "source": "https://github.com/putyourlightson/craft-blitz",
         "issues": "https://github.com/putyourlightson/craft-blitz/issues"
       },
-      "time": "2026-12-07T15:36:44+00:00",
-      "published-time": "2026-12-07T15:37:11+00:00"
+      "time": "2026-12-15T17:28:04+00:00",
+      "published-time": "2026-12-15T17:28:27+00:00"
     },
     {
       "name": "putyourlightson/craft-sherlock",
@@ -9243,25 +9243,25 @@
     },
     {
       "name": "symfony/filesystem",
-      "version": "v8.0.15",
+      "version": "v7.4.27",
       "source": {
         "type": "git",
         "url": "https://github.com/symfony/filesystem.git",
-        "reference": "3d190c51f717870eed9aa5e9c7cb927ffc911d05"
+        "reference": "f9a55e92503cecd7d269ad172f504843ea3e754c"
       },
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/symfony/filesystem/zipball/3d190c51f717870eed9aa5e9c7cb927ffc911d05",
-        "reference": "3d190c51f717870eed9aa5e9c7cb927ffc911d05",
+        "url": "https://api.github.com/repos/symfony/filesystem/zipball/f9a55e92503cecd7d269ad172f504843ea3e754c",
+        "reference": "f9a55e92503cecd7d269ad172f504843ea3e754c",
         "shasum": ""
       },
       "require": {
-        "php": ">=8.4",
+        "php": ">=8.2",
         "symfony/polyfill-ctype": "~1.8",
         "symfony/polyfill-mbstring": "~1.8"
       },
       "require-dev": {
-        "symfony/process": "^7.4|^8.0"
+        "symfony/process": "^6.4|^7.0|^8.0"
       },
       "type": "library",
       "autoload": {
@@ -9289,7 +9289,7 @@
       "description": "Provides basic utilities for the filesystem",
       "homepage": "https://symfony.com",
       "support": {
-        "source": "https://github.com/symfony/filesystem/tree/v8.0.15"
+        "source": "https://github.com/symfony/filesystem/tree/v7.4.27"
       },
       "funding": [
         {
@@ -9309,8 +9309,8 @@
           "type": "tidelift"
         }
       ],
-      "time": "2026-07-22T15:20:43+00:00",
-      "published-time": "2026-07-29T11:48:27+00:00"
+      "time": "2026-12-15T12:29:56+00:00",
+      "published-time": "2026-12-16T08:29:27+00:00"
     },
     {
       "name": "symfony/finder",
@@ -12016,11 +12016,11 @@
     },
     {
       "name": "verbb/expanded-singles",
-      "version": "3.0.11",
+      "version": "3.1.0",
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/verbb/expanded-singles/zipball/a2a4c727f4b0f6c315b3d67a6fe32fb218c66153",
-        "reference": "a2a4c727f4b0f6c315b3d67a6fe32fb218c66153",
+        "url": "https://api.github.com/repos/verbb/expanded-singles/zipball/bdcf47ab91648f11bc68b83c282af843049048ca",
+        "reference": "bdcf47ab91648f11bc68b83c282af843049048ca",
         "shasum": ""
       },
       "require": {
@@ -12065,15 +12065,16 @@
         "docs": "https://github.com/verbb/expanded-singles",
         "rss": "https://github.com/verbb/expanded-singles/commits/v2.atom"
       },
-      "time": "2026-11-05T12:14:48+00:00"
+      "time": "2026-12-11T03:08:28+00:00",
+      "published-time": "2026-12-11T03:08:32+00:00"
     },
     {
       "name": "verbb/hyper",
-      "version": "3.3.1",
+      "version": "3.3.2",
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/verbb/hyper/zipball/56e3ad9b4a0423e6ae2d9eb33f1c6323337e873d",
-        "reference": "56e3ad9b4a0423e6ae2d9eb33f1c6323337e873d",
+        "url": "https://api.github.com/repos/verbb/hyper/zipball/6ce4a15aa0eee8cc2f5cd906e8e6841710a269bc",
+        "reference": "6ce4a15aa0eee8cc2f5cd906e8e6841710a269bc",
         "shasum": ""
       },
       "require": {
@@ -12119,8 +12120,8 @@
         "docs": "https://github.com/verbb/hyper",
         "rss": "https://github.com/verbb/hyper/commits/beta.atom"
       },
-      "time": "2026-12-04T20:55:59+00:00",
-      "published-time": "2026-12-04T20:57:11+00:00"
+      "time": "2026-12-11T03:09:32+00:00",
+      "published-time": "2026-12-11T03:10:31+00:00"
     },
     {
       "name": "verbb/navigation",

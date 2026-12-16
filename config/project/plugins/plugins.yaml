@@ -6,7 +6,7 @@ blitz:
   edition: standard
   enabled: true
   licenseKey: ONU7VUDYBB41UH09QCWVCXLC
-  schemaVersion: 5.16.0
+  schemaVersion: 5.17.0
 ckeditor:
   edition: standard
   enabled: true
