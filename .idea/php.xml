@@ -272,25 +272,17 @@
           </envs>
         </remote_data>
       </interpreter>
-      <interpreter id="118277a6-e6f0-4ccb-b16a-7815f40ae6f6" name="your-project-slug" home="docker-compose://DATA" auto="false" debugger_id="php.debugger.XDebug">
-        <remote_data INTERPRETER_PATH="php8.4" HELPERS_PATH="/opt/.phpstorm_helpers" VALID="true" RUN_AS_ROOT_VIA_SUDO="false" DOCKER_ACCOUNT_NAME="Docker" DOCKER_COMPOSE_SERVICE_NAME="web" DOCKER_REMOTE_PROJECT_PATH="/opt/project">
+      <interpreter id="118277a6-e6f0-4ccb-b16a-7815f40ae6f6" name="your-project-slug" home="dbst://DATA" auto="false" debugger_id="php.debugger.XDebug">
+        <remote_data INTERPRETER_PATH="php8.4" HELPERS_PATH="/tmp/.phpstorm_helpers" VALID="true" RUN_AS_ROOT_VIA_SUDO="false" DDEV_PROJECT_NAME="your-project-slug" DDEV_SERVICE_NAME="web">
           <PathMappingSettings>
             <option name="pathMappings">
               <list>
                 <mapping local-root="$PROJECT_DIR$" remote-root="/var/www/html" />
-                <mapping local-root="$PROJECT_DIR$/.ddev" remote-root="/mnt/ddev_config" />
-                <mapping local-root="$USER_HOME$/.claude/skills" remote-root="/Users/cmalven/.claude/skills" />
-                <mapping local-root="$APPLICATION_CONFIG_DIR$/scratches" remote-root="/opt/scratches" />
+                <mapping local-root="$PROJECT_DIR$" remote-root="/var/www/html" />
+                <mapping local-root="$APPLICATION_CONFIG_DIR$/scratches" remote-root="/tmp/scratches" />
               </list>
             </option>
           </PathMappingSettings>
-          <type_data command="EXEC" />
-          <dockerComposeConfigurationPaths>
-            <item value="$PROJECT_DIR$/.ddev/.ddev-docker-compose-full.yaml" />
-          </dockerComposeConfigurationPaths>
-          <envs>
-            <env name="COMPOSE_PROJECT_NAME" value="ddev-your-project-slug" />
-          </envs>
         </remote_data>
       </interpreter>
     </interpreters>
