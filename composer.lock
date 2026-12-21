@@ -4,7 +4,7 @@
     "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
     "This file is @generated automatically"
   ],
-  "content-hash": "e2aff553f157d7542eb77d337d8b3a1b",
+  "content-hash": "0b6fa2b143dcc3464bf837dbae755005",
   "packages": [
     {
       "name": "amphp/amp",
@@ -2163,26 +2163,40 @@
     },
     {
       "name": "cypresslab/gitelephant",
-      "version": "v4.6.0",
+      "version": "v5.1.1",
+      "source": {
+        "type": "git",
+        "url": "https://github.com/matteosister/GitElephant.git",
+        "reference": "1d18fe579afe0fd7933d1216a5c3fbd2d214a09a"
+      },
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/matteosister/GitElephant/zipball/4e546eee4c9ad1e0226054f5756c4ef5217e2929",
-        "reference": "4e546eee4c9ad1e0226054f5756c4ef5217e2929",
+        "url": "https://api.github.com/repos/matteosister/GitElephant/zipball/1d18fe579afe0fd7933d1216a5c3fbd2d214a09a",
+        "reference": "1d18fe579afe0fd7933d1216a5c3fbd2d214a09a",
         "shasum": ""
       },
       "require": {
-        "php": ">=7.2.0",
-        "phpoption/phpoption": "1.*",
-        "symfony/filesystem": ">=3.4",
-        "symfony/finder": ">=3.4",
-        "symfony/process": ">=3.4"
+        "php": ">=8.1",
+        "phpoption/phpoption": "^1.9",
+        "symfony/filesystem": "^6.4 || ^7.0 || ^8.0",
+        "symfony/finder": "^6.4 || ^7.0 || ^8.0",
+        "symfony/process": "^6.4 || ^7.0 || ^8.0"
+      },
+      "require-dev": {
+        "mockery/mockery": "^1.6",
+        "phpstan/phpstan": "^2.0",
+        "phpstan/phpstan-phpunit": "^2.0",
+        "phpunit/phpunit": "^10.5 || ^11.0",
+        "rector/rector": "^2.0",
+        "symplify/easy-coding-standard": "^12.0 || ^13.0"
       },
       "type": "library",
       "autoload": {
-        "psr-0": {
-          "GitElephant": "src/"
+        "psr-4": {
+          "GitElephant\\": "src/GitElephant/"
         }
       },
+      "notification-url": "https://packagist.org/downloads/",
       "license": [
         "LGPL-3.0+"
       ],
@@ -2197,7 +2211,12 @@
       "keywords": [
         "git"
       ],
-      "time": "2024-11-26T16:23:11+00:00"
+      "support": {
+        "issues": "https://github.com/matteosister/GitElephant/issues",
+        "source": "https://github.com/matteosister/GitElephant/tree/v5.1.1"
+      },
+      "time": "2026-11-22T21:08:19+00:00",
+      "published-time": "2026-11-23T06:20:07+00:00"
     },
     {
       "name": "dasprid/enum",
@@ -7564,18 +7583,18 @@
     },
     {
       "name": "putyourlightson/craft-blitz",
-      "version": "5.17.0",
+      "version": "5.17.1",
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/putyourlightson/craft-blitz/zipball/427c21c34ddf0f5e497539862ee9ef8974af6b57",
-        "reference": "427c21c34ddf0f5e497539862ee9ef8974af6b57",
+        "url": "https://api.github.com/repos/putyourlightson/craft-blitz/zipball/406b6407923d4f144447918a0f9c56d598a1483b",
+        "reference": "406b6407923d4f144447918a0f9c56d598a1483b",
         "shasum": ""
       },
       "require": {
         "amphp/http-client": "^5.0",
         "amphp/parallel": "^2.0",
         "craftcms/cms": "^5.9",
-        "cypresslab/gitelephant": "^4.0",
+        "cypresslab/gitelephant": "^5.0",
         "php": "^8.2",
         "putyourlightson/craft-sprig-core": "^3.0"
       },
@@ -7612,8 +7631,8 @@
         "source": "https://github.com/putyourlightson/craft-blitz",
         "issues": "https://github.com/putyourlightson/craft-blitz/issues"
       },
-      "time": "2026-12-15T17:28:04+00:00",
-      "published-time": "2026-12-15T17:28:27+00:00"
+      "time": "2026-12-17T13:18:15+00:00",
+      "published-time": "2026-12-17T13:20:04+00:00"
     },
     {
       "name": "putyourlightson/craft-sherlock",
@@ -9238,25 +9257,25 @@
     },
     {
       "name": "symfony/filesystem",
-      "version": "v8.0.15",
+      "version": "v7.4.27",
       "source": {
         "type": "git",
         "url": "https://github.com/symfony/filesystem.git",
-        "reference": "3d190c51f717870eed9aa5e9c7cb927ffc911d05"
+        "reference": "f9a55e92503cecd7d269ad172f504843ea3e754c"
       },
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/symfony/filesystem/zipball/3d190c51f717870eed9aa5e9c7cb927ffc911d05",
-        "reference": "3d190c51f717870eed9aa5e9c7cb927ffc911d05",
+        "url": "https://api.github.com/repos/symfony/filesystem/zipball/f9a55e92503cecd7d269ad172f504843ea3e754c",
+        "reference": "f9a55e92503cecd7d269ad172f504843ea3e754c",
         "shasum": ""
       },
       "require": {
-        "php": ">=8.4",
+        "php": ">=8.2",
         "symfony/polyfill-ctype": "~1.8",
         "symfony/polyfill-mbstring": "~1.8"
       },
       "require-dev": {
-        "symfony/process": "^7.4|^8.0"
+        "symfony/process": "^6.4|^7.0|^8.0"
       },
       "type": "library",
       "autoload": {
@@ -9284,7 +9303,7 @@
       "description": "Provides basic utilities for the filesystem",
       "homepage": "https://symfony.com",
       "support": {
-        "source": "https://github.com/symfony/filesystem/tree/v8.0.15"
+        "source": "https://github.com/symfony/filesystem/tree/v7.4.27"
       },
       "funding": [
         {
@@ -9304,8 +9323,8 @@
           "type": "tidelift"
         }
       ],
-      "time": "2026-07-22T15:20:43+00:00",
-      "published-time": "2026-07-29T11:48:27+00:00"
+      "time": "2026-12-15T12:29:56+00:00",
+      "published-time": "2026-12-16T08:29:27+00:00"
     },
     {
       "name": "symfony/finder",
@@ -12065,11 +12084,11 @@
     },
     {
       "name": "verbb/hyper",
-      "version": "3.3.2",
+      "version": "3.4.0",
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/verbb/hyper/zipball/6ce4a15aa0eee8cc2f5cd906e8e6841710a269bc",
-        "reference": "6ce4a15aa0eee8cc2f5cd906e8e6841710a269bc",
+        "url": "https://api.github.com/repos/verbb/hyper/zipball/77d65e7e035b58a0e1179feb86672f08636c6ab1",
+        "reference": "77d65e7e035b58a0e1179feb86672f08636c6ab1",
         "shasum": ""
       },
       "require": {
@@ -12115,16 +12134,16 @@
         "docs": "https://github.com/verbb/hyper",
         "rss": "https://github.com/verbb/hyper/commits/beta.atom"
       },
-      "time": "2026-12-11T03:09:32+00:00",
-      "published-time": "2026-12-11T03:10:31+00:00"
+      "time": "2026-12-18T23:40:35+00:00",
+      "published-time": "2026-12-18T23:43:10+00:00"
     },
     {
       "name": "verbb/navigation",
-      "version": "4.3.0",
+      "version": "4.3.1",
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/verbb/navigation/zipball/410879445791315257859ae94d097af71532e9be",
-        "reference": "410879445791315257859ae94d097af71532e9be",
+        "url": "https://api.github.com/repos/verbb/navigation/zipball/a2f78015b9b3759801ce8fc7badef14b9736205f",
+        "reference": "a2f78015b9b3759801ce8fc7badef14b9736205f",
         "shasum": ""
       },
       "require": {
@@ -12170,8 +12189,8 @@
         "docs": "https://github.com/verbb/navigation",
         "rss": "https://github.com/verbb/navigation/commits/v2.atom"
       },
-      "time": "2026-12-02T09:33:38+00:00",
-      "published-time": "2026-12-02T09:33:56+00:00"
+      "time": "2026-12-18T23:41:02+00:00",
+      "published-time": "2026-12-18T23:45:51+00:00"
     },
     {
       "name": "verbb/queue-monitor",
