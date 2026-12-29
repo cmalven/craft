@@ -4,7 +4,7 @@
     "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
     "This file is @generated automatically"
   ],
-  "content-hash": "e23452da0e355768cb488606caafc7ab",
+  "content-hash": "17f092b201e7b0b6a54727fb9819fab4",
   "packages": [
     {
       "name": "amphp/amp",
@@ -1046,16 +1046,16 @@
     },
     {
       "name": "aws/aws-sdk-php",
-      "version": "3.416.0",
+      "version": "3.416.1",
       "source": {
         "type": "git",
         "url": "https://github.com/aws/aws-sdk-php.git",
-        "reference": "b5508fd8bc78b0536051f09838b49eb376869bbe"
+        "reference": "bbb6799f1661c8b45e2edff42a366e087ffd31de"
       },
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/b5508fd8bc78b0536051f09838b49eb376869bbe",
-        "reference": "b5508fd8bc78b0536051f09838b49eb376869bbe",
+        "url": "https://api.github.com/repos/aws/aws-sdk-php/zipball/bbb6799f1661c8b45e2edff42a366e087ffd31de",
+        "reference": "bbb6799f1661c8b45e2edff42a366e087ffd31de",
         "shasum": ""
       },
       "require": {
@@ -1137,10 +1137,10 @@
       "support": {
         "forum": "https://github.com/aws/aws-sdk-php/discussions",
         "issues": "https://github.com/aws/aws-sdk-php/issues",
-        "source": "https://github.com/aws/aws-sdk-php/tree/3.416.0"
+        "source": "https://github.com/aws/aws-sdk-php/tree/3.416.1"
       },
-      "time": "2026-12-28T19:07:49+00:00",
-      "published-time": "2026-12-28T19:14:50+00:00"
+      "time": "2026-12-29T19:08:17+00:00",
+      "published-time": "2026-12-29T19:15:36+00:00"
     },
     {
       "name": "bacon/bacon-qr-code",
@@ -1678,18 +1678,21 @@
     },
     {
       "name": "craftcms/aws-s3",
-      "version": "2.3.2",
+      "version": "2.4.0",
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/craftcms/aws-s3/zipball/9a6c53bcffc33f326411e4568f3bb4637b2c95fa",
-        "reference": "9a6c53bcffc33f326411e4568f3bb4637b2c95fa",
+        "url": "https://api.github.com/repos/craftcms/aws-s3/zipball/fcf0c68970cad2aa852182c4514ae3fc010e35d4",
+        "reference": "fcf0c68970cad2aa852182c4514ae3fc010e35d4",
         "shasum": ""
       },
       "require": {
         "craftcms/cms": "^4.0.0-beta.1|^5.0.0-beta.1",
         "craftcms/flysystem": "^1.0.0-beta.2|^2.0.0",
         "league/flysystem-aws-s3-v3": "^3.0.0",
-        "php": "^8.1.0"
+        "php": "^8.2.0"
+      },
+      "conflict": {
+        "mtdowling/jmespath.php": "<2.9.4"
       },
       "type": "craft-plugin",
       "extra": {
@@ -1727,7 +1730,8 @@
         "docs": "https://github.com/craftcms/aws-s3/blob/master/README.md",
         "rss": "https://github.com/craftcms/aws-s3/commits/master.atom"
       },
-      "time": "2026-08-14T17:07:43+00:00"
+      "time": "2026-12-23T00:34:08+00:00",
+      "published-time": "2026-12-23T00:37:09+00:00"
     },
     {
       "name": "craftcms/ckeditor",
@@ -1785,11 +1789,11 @@
     },
     {
       "name": "craftcms/cms",
-      "version": "5.12.7",
+      "version": "5.12.8",
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/craftcms/cms/zipball/f9486cb0ba89c291a805d427b196e1a52b1b569e",
-        "reference": "f9486cb0ba89c291a805d427b196e1a52b1b569e",
+        "url": "https://api.github.com/repos/craftcms/cms/zipball/c04c5e165b7cb993d232340833200824c566af6c",
+        "reference": "c04c5e165b7cb993d232340833200824c566af6c",
         "shasum": ""
       },
       "require": {
@@ -1900,8 +1904,8 @@
         "docs": "https://craftcms.com/docs/5.x/",
         "rss": "https://github.com/craftcms/cms/releases.atom"
       },
-      "time": "2026-12-21T17:59:34+00:00",
-      "published-time": "2026-12-21T18:01:26+00:00"
+      "time": "2026-12-22T19:27:08+00:00",
+      "published-time": "2026-12-22T19:43:46+00:00"
     },
     {
       "name": "craftcms/flysystem",
@@ -5801,11 +5805,11 @@
     },
     {
       "name": "nystudio107/craft-seomatic",
-      "version": "5.1.25",
+      "version": "5.1.26",
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/nystudio107/craft-seomatic/zipball/2ff4dd70203be9d5cb410c6f969269ca04d9f803",
-        "reference": "2ff4dd70203be9d5cb410c6f969269ca04d9f803",
+        "url": "https://api.github.com/repos/nystudio107/craft-seomatic/zipball/9e3ffd7c3317adaa5b4ba73220a227de22b158ed",
+        "reference": "9e3ffd7c3317adaa5b4ba73220a227de22b158ed",
         "shasum": ""
       },
       "require": {
@@ -5858,8 +5862,8 @@
         "issues": "https://nystudio107.com/plugins/seomatic/support",
         "source": "https://github.com/nystudio107/craft-seomatic"
       },
-      "time": "2026-11-27T17:41:10+00:00",
-      "published-time": "2026-11-27T17:41:19+00:00"
+      "time": "2026-12-27T22:27:09+00:00",
+      "published-time": "2026-12-27T22:27:21+00:00"
     },
     {
       "name": "nystudio107/craft-twig-sandbox",
@@ -7584,11 +7588,11 @@
     },
     {
       "name": "putyourlightson/craft-blitz",
-      "version": "5.17.1",
+      "version": "5.17.2",
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/putyourlightson/craft-blitz/zipball/406b6407923d4f144447918a0f9c56d598a1483b",
-        "reference": "406b6407923d4f144447918a0f9c56d598a1483b",
+        "url": "https://api.github.com/repos/putyourlightson/craft-blitz/zipball/39a36219115e2248da55622cbda9b6394d6cecbb",
+        "reference": "39a36219115e2248da55622cbda9b6394d6cecbb",
         "shasum": ""
       },
       "require": {
@@ -7632,8 +7636,8 @@
         "source": "https://github.com/putyourlightson/craft-blitz",
         "issues": "https://github.com/putyourlightson/craft-blitz/issues"
       },
-      "time": "2026-12-17T13:18:15+00:00",
-      "published-time": "2026-12-17T13:20:04+00:00"
+      "time": "2026-12-28T13:29:53+00:00",
+      "published-time": "2026-12-28T13:33:12+00:00"
     },
     {
       "name": "putyourlightson/craft-sherlock",
@@ -9261,25 +9265,25 @@
     },
     {
       "name": "symfony/filesystem",
-      "version": "v8.0.15",
+      "version": "v7.4.27",
       "source": {
         "type": "git",
         "url": "https://github.com/symfony/filesystem.git",
-        "reference": "3d190c51f717870eed9aa5e9c7cb927ffc911d05"
+        "reference": "f9a55e92503cecd7d269ad172f504843ea3e754c"
       },
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/symfony/filesystem/zipball/3d190c51f717870eed9aa5e9c7cb927ffc911d05",
-        "reference": "3d190c51f717870eed9aa5e9c7cb927ffc911d05",
+        "url": "https://api.github.com/repos/symfony/filesystem/zipball/f9a55e92503cecd7d269ad172f504843ea3e754c",
+        "reference": "f9a55e92503cecd7d269ad172f504843ea3e754c",
         "shasum": ""
       },
       "require": {
-        "php": ">=8.4",
+        "php": ">=8.2",
         "symfony/polyfill-ctype": "~1.8",
         "symfony/polyfill-mbstring": "~1.8"
       },
       "require-dev": {
-        "symfony/process": "^7.4|^8.0"
+        "symfony/process": "^6.4|^7.0|^8.0"
       },
       "type": "library",
       "autoload": {
@@ -9307,7 +9311,7 @@
       "description": "Provides basic utilities for the filesystem",
       "homepage": "https://symfony.com",
       "support": {
-        "source": "https://github.com/symfony/filesystem/tree/v8.0.15"
+        "source": "https://github.com/symfony/filesystem/tree/v7.4.27"
       },
       "funding": [
         {
@@ -9327,8 +9331,8 @@
           "type": "tidelift"
         }
       ],
-      "time": "2026-07-22T15:20:43+00:00",
-      "published-time": "2026-07-29T11:48:27+00:00"
+      "time": "2026-12-15T12:29:56+00:00",
+      "published-time": "2026-12-16T08:29:27+00:00"
     },
     {
       "name": "symfony/finder",
@@ -12034,11 +12038,11 @@
     },
     {
       "name": "verbb/expanded-singles",
-      "version": "3.1.0",
+      "version": "3.1.1",
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/verbb/expanded-singles/zipball/bdcf47ab91648f11bc68b83c282af843049048ca",
-        "reference": "bdcf47ab91648f11bc68b83c282af843049048ca",
+        "url": "https://api.github.com/repos/verbb/expanded-singles/zipball/40e49f38e0e400f005673f0dee393566f3f9f212",
+        "reference": "40e49f38e0e400f005673f0dee393566f3f9f212",
         "shasum": ""
       },
       "require": {
@@ -12083,16 +12087,16 @@
         "docs": "https://github.com/verbb/expanded-singles",
         "rss": "https://github.com/verbb/expanded-singles/commits/v2.atom"
       },
-      "time": "2026-12-11T03:08:28+00:00",
-      "published-time": "2026-12-11T03:08:32+00:00"
+      "time": "2026-12-27T21:50:33+00:00",
+      "published-time": "2026-12-27T21:50:38+00:00"
     },
     {
       "name": "verbb/hyper",
-      "version": "3.4.0",
+      "version": "3.4.1",
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/verbb/hyper/zipball/77d65e7e035b58a0e1179feb86672f08636c6ab1",
-        "reference": "77d65e7e035b58a0e1179feb86672f08636c6ab1",
+        "url": "https://api.github.com/repos/verbb/hyper/zipball/e484704da4783c438133aab96955528d5d3719bf",
+        "reference": "e484704da4783c438133aab96955528d5d3719bf",
         "shasum": ""
       },
       "require": {
@@ -12138,16 +12142,16 @@
         "docs": "https://github.com/verbb/hyper",
         "rss": "https://github.com/verbb/hyper/commits/beta.atom"
       },
-      "time": "2026-12-18T23:40:35+00:00",
-      "published-time": "2026-12-18T23:43:10+00:00"
+      "time": "2026-12-27T21:51:42+00:00",
+      "published-time": "2026-12-27T21:53:38+00:00"
     },
     {
       "name": "verbb/navigation",
-      "version": "4.3.1",
+      "version": "4.3.2",
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/verbb/navigation/zipball/a2f78015b9b3759801ce8fc7badef14b9736205f",
-        "reference": "a2f78015b9b3759801ce8fc7badef14b9736205f",
+        "url": "https://api.github.com/repos/verbb/navigation/zipball/64dfd53f93a83a9dfcec723f5e642913721d486b",
+        "reference": "64dfd53f93a83a9dfcec723f5e642913721d486b",
         "shasum": ""
       },
       "require": {
@@ -12193,16 +12197,16 @@
         "docs": "https://github.com/verbb/navigation",
         "rss": "https://github.com/verbb/navigation/commits/v2.atom"
       },
-      "time": "2026-12-18T23:41:02+00:00",
-      "published-time": "2026-12-18T23:45:51+00:00"
+      "time": "2026-12-27T21:52:27+00:00",
+      "published-time": "2026-12-27T21:53:17+00:00"
     },
     {
       "name": "verbb/queue-monitor",
-      "version": "2.0.10",
+      "version": "2.0.11",
       "dist": {
         "type": "zip",
-        "url": "https://api.github.com/repos/verbb/queue-monitor/zipball/3d58aab87887e07ccf1975c397d5bcd6a09beaec",
-        "reference": "3d58aab87887e07ccf1975c397d5bcd6a09beaec",
+        "url": "https://api.github.com/repos/verbb/queue-monitor/zipball/ef116b39171e67b1b7154e32cae5879fb365a86c",
+        "reference": "ef116b39171e67b1b7154e32cae5879fb365a86c",
         "shasum": ""
       },
       "require": {
@@ -12247,7 +12251,8 @@
         "docs": "https://github.com/verbb/queue-monitor",
         "rss": "https://github.com/verbb/queue-monitor/commits/v2.atom"
       },
-      "time": "2026-10-07T09:05:37+00:00"
+      "time": "2026-12-27T21:53:59+00:00",
+      "published-time": "2026-12-27T21:56:57+00:00"
     },
     {
       "name": "vlucas/phpdotenv",
