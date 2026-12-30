@@ -1,0 +1,17 @@
+# Keep Claude Code's native install in a Docker named volume instead of the
+# image, so its auto-updates survive `ddev restart`/rebuilds. The fixed name
+# means every DDEV project on the machine shares one install: update it in one
+# project and the rest pick it up on their next launch.
+#
+# `external: true` stops Compose warning that the volume belongs to another
+# project; the pre-start hook in config.claude.yaml creates it if it's missing.
+# Reset with `docker volume rm ddev-claude-code` (the next start reinstalls).
+services:
+  web:
+    volumes:
+      - ddev-claude-code:/opt/claude-code
+
+volumes:
+  ddev-claude-code:
+    name: ddev-claude-code
+    external: true

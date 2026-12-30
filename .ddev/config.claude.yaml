@@ -1,0 +1,54 @@
+# Claude Code config and install hooks. DDEV merges this file into config.yaml.
+# The install itself lives in the ddev-claude-code volume (see
+# docker-compose.claude-install.yaml); these hooks create, fill and link it.
+
+# Point Claude Code in the container at the project's .claude-ddev/ config.
+# DDEV appends this to config.yaml's web_environment rather than replacing it.
+web_environment:
+  - CLAUDE_CONFIG_DIR=/var/www/html/.claude-ddev
+  # Keep the login in DDEV's global cache volume, which every project mounts,
+  # so one `/login` covers them all. Undocumented variable: if projects start
+  # asking for their own login after a Claude update, check this first.
+  - CLAUDE_SECURESTORAGE_CONFIG_DIR=/mnt/ddev-global-cache/claude-auth
+
+hooks:
+  pre-start:
+    # Idempotent: prints the name and does nothing if the volume exists.
+    - exec-host: docker volume create ddev-claude-code >/dev/null
+  post-start:
+    - exec: |
+        set -eu
+
+        # Docker creates the volume root-owned; hand it to the container user.
+        [ -w /opt/claude-code ] || sudo chown "$(id -u):$(id -g)" /opt/claude-code
+
+        # Private directory for the shared login (see web_environment above).
+        mkdir -p -m 700 /mnt/ddev-global-cache/claude-auth
+
+        # Point the native installer's data dir at the volume, so installs and
+        # auto-updates land there. The container's home resets on restart, so
+        # this link is recreated every start.
+        mkdir -p ~/.local/share ~/.local/bin
+        rm -rf ~/.local/share/claude
+        ln -s /opt/claude-code ~/.local/share/claude
+
+        # First start on this machine: download Claude Code (~290 MB).
+        if ! ls /opt/claude-code/versions 2>/dev/null | grep -qE '^[0-9]+\.[0-9]+\.[0-9]+$'; then
+          echo "Installing Claude Code into the ddev-claude-code volume..."
+          curl -fsSL https://claude.ai/install.sh | bash
+        fi
+
+        # Remove any npm copy (from the old Dockerfile.claude setup), which
+        # would otherwise shadow the native install.
+        if [ -d "$(npm root -g 2>/dev/null)/@anthropic-ai/claude-code" ]; then
+          npm uninstall -g @anthropic-ai/claude-code >/dev/null
+        fi
+
+        # Recreate the launcher link the installer made, to the newest version.
+        # It must go through ~/.local/share/claude (not /opt/claude-code) or
+        # the updater won't recognise it as its own and stops repointing it.
+        # ~/.local/bin isn't on the container's PATH, so /usr/local/bin points
+        # at it too, for `ddev exec claude` and `ddev ssh`.
+        latest=$(ls /opt/claude-code/versions | grep -E '^[0-9]+\.[0-9]+\.[0-9]+$' | sort -V | tail -1)
+        ln -sfn ~/.local/share/claude/versions/"$latest" ~/.local/bin/claude
+        sudo ln -sfn ~/.local/bin/claude /usr/local/bin/claude

@@ -15,6 +15,5 @@ nfs_mount_enabled: false
 mutagen_enabled: false
 use_dns_when_possible: true
 composer_version: "2"
-web_environment:
-    - CLAUDE_CONFIG_DIR=/var/www/html/.claude-ddev
+web_environment: []
 nodejs_version: "24"

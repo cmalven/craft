@@ -1,0 +1,65 @@
+# Hosts Claude may curl without a permission prompt. One per line.
+#   example.com      matches example.com only
+#   *.example.com    matches any subdomain (not example.com itself)
+# Read on every Bash call, so edits apply immediately.
+
+# GitHub
+github.com
+api.github.com
+codeload.github.com
+gist.github.com
+raw.githubusercontent.com
+gist.githubusercontent.com
+objects.githubusercontent.com
+release-assets.githubusercontent.com
+
+# Package registries and CDNs
+registry.npmjs.org
+www.npmjs.com
+registry.yarnpkg.com
+unpkg.com
+cdn.jsdelivr.net
+data.jsdelivr.com
+cdnjs.cloudflare.com
+api.cdnjs.com
+packagist.org
+repo.packagist.org
+pypi.org
+files.pythonhosted.org
+hub.docker.com
+registry.hub.docker.com
+
+# Craft CMS
+craftcms.com
+docs.craftcms.com
+plugins.craftcms.com
+api.craftcms.com
+
+# Language and tool docs
+developer.mozilla.org
+www.php.net
+php.net
+nodejs.org
+caniuse.com
+docs.ddev.com
+ddev.readthedocs.io
+sass-lang.com
+tailwindcss.com
+vite.dev
+vitejs.dev
+alpinejs.dev
+docs.docker.com
+www.figma.com
+api.figma.com
+
+# Anthropic / Claude
+docs.anthropic.com
+docs.claude.com
+code.claude.com
+support.claude.com
+www.anthropic.com
+
+# General reference
+stackoverflow.com
+api.stackexchange.com
+en.wikipedia.org

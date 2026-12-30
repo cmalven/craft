@@ -33,4 +33,7 @@ done
 # documented hint for that case; it must be set on the host wrapper command
 # (setting it inside the container is invisible to Herdr).
 # Requires Herdr >= 0.8.x; older versions ignore it.
-HERDR_AGENT=claude exec docker exec "${tty_flags[@]}" -w /var/www/html "ddev-${DDEV_SITENAME}-web" claude "$@"
+# ~/.local/bin goes on PATH because the native install expects it there
+# (see .ddev/config.claude.yaml); without it `claude doctor` warns.
+HERDR_AGENT=claude exec docker exec "${tty_flags[@]}" -w /var/www/html "ddev-${DDEV_SITENAME}-web" \
+  bash -c 'PATH="$HOME/.local/bin:$PATH" exec claude "$@"' claude "$@"

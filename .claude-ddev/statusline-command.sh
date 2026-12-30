@@ -1,5 +1,5 @@
 #!/bin/bash
-# Claude Code statusline: context bar, model, session cost, session name (if set).
+# Claude Code statusline: DDEV project, context bar, model, session cost, session name (if set).
 input=$(cat)
 
 # One jq call; each field on its own line, in order.
@@ -40,7 +40,12 @@ fi
 # --- session cost (computed by Claude Code with current pricing) ---
 cost=$(printf '%.2f' "$cost")
 
-line="${bar} ${pct_c}${used_int}% CTX${reset}"
+# DDEV project name, so it's clear which container this session lives in.
+# DDEV sets DDEV_SITENAME in the web container; omitted elsewhere.
+project_c=$'\033[38;5;110m'
+line=""
+[ -n "${DDEV_SITENAME:-}" ] && line="${project_c}${DDEV_SITENAME}${reset}   "
+line="${line}${bar} ${pct_c}${used_int}% CTX${reset}"
 [ -n "$model" ] && line="${line}   ${model}"
 line="${line}   ${dim}~\$${cost}${reset}"
 [ -n "$session_name" ] && line="${line}   ${dim}${session_name}${reset}"
